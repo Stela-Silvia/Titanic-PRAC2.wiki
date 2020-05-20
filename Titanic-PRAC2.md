@@ -1,4 +1,3 @@
-# Titanic-PRAC2
 # Estadísticas de supervivencia de los pasajeros del Titanic
 
 ## Miembros del equipo
